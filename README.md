@@ -23,6 +23,7 @@ https://github.com/Gcq0523/0523-scum-mods/releases/latest/download/manifest.json
 在发布者工具的「维护者工具箱」中添加、删除、更新或停用真实模组后，点击「发布到 GitHub…」。程序会先上传新增或变化的模组和清单到草稿 Release，全部完成后再发布为 latest。玩家不需要更换安装器。
 
 - 清单中的模组下载地址始终使用正式标签 URL，不使用草稿状态的临时 `untagged-...` 地址。
+- ZIP 模组在清单中的 `size` 使用压缩包文件本身的长度，不使用解压后的总大小。
 - 发布过程中遇到临时网络错误会自动重试；读取上一版清单优先使用 `api.github.com`，避免 `github.com` 超时导致无法发布。
 - 上传令牌只保存在发布者本机，不会提交到本仓库，也不会进入玩家版。
 - 每个 Release 附件必须小于 2 GiB。
