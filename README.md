@@ -4,13 +4,15 @@
 
 ## 玩家
 
-使用 v2.1.0 或更新版本的「0523专属Mod安装器」玩家包。解锁后程序会自动读取：
+使用 v2.2.0 或更新版本的「0523专属Mod安装器」玩家包。解锁后程序会自动读取官方在线模组库：
 
 ```text
 https://github.com/Gcq0523/0523-scum-mods/releases/latest/download/manifest.json
 ```
 
 只下载新增或内容变化的模组，并校验 SHA-256。网络不可用时会沿用上次缓存的清单与模组。
+
+玩家版还会自动尝试配置 Steam 启动参数 `-fileopenlog -nobattleye`，并提供“一键清除所有 Mod”来清理游戏中的全部 Mod（含手动安装的外部 Mod）。玩家界面不会显示仓库地址或上传信息。
 
 ## 发布者
 
